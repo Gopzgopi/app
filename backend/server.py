@@ -547,6 +547,10 @@ async def transcribe_audio(file: UploadFile = File(...), current_user: User = De
         logger.error(f"Transcription error: {str(e)}")
         raise HTTPException(status_code=500, detail=str(e))
 
+@api_router.get("/")
+async def root():
+    return {"message": "EduCrate API is running"}
+
 app.include_router(api_router)
 
 app.add_middleware(
