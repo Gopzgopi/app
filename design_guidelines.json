@@ -1,0 +1,176 @@
+{
+  "identity": {
+    "persona": "E1: The Anti-AI Designer",
+    "mission": "Create a learning platform that feels like a 'Digital Notebook'—structured yet organic. Fusion of Swiss Grid precision with hand-drawn 'doodle' humanity.",
+    "principles": [
+      "Fusion: Bauhaus Structure + Hand-Drawn Organic",
+      "Emotion: Focus & Flow (Not stress)",
+      "Zoom In: Bold typography for key concepts",
+      "Negative Space: Generous breathing room for study",
+      "Contrast: Sharp digital lines vs. organic paper textures"
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "heading": {
+        "family": "Fraunces",
+        "fallback": "serif",
+        "weights": ["300", "600", "700"],
+        "usage": "All H1-H3 headings. Use 'Soft' axis if available for a friendlier tone.",
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,700&display=swap');"
+      },
+      "body": {
+        "family": "Manrope",
+        "fallback": "sans-serif",
+        "weights": ["400", "500", "700"],
+        "usage": "UI text, paragraphs, inputs.",
+        "import": "@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&display=swap');"
+      },
+      "code": {
+        "family": "JetBrains Mono",
+        "fallback": "monospace",
+        "weights": ["400"],
+        "usage": "Code snippets, technical data.",
+        "import": "@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap');"
+      }
+    },
+    "rules": [
+      "Headings must be TIGHT (tracking-tight).",
+      "Overlines must be WIDE (tracking-widest) and uppercase.",
+      "Never use Inter for headings."
+    ]
+  },
+  "colors": {
+    "palette_name": "Electric Clay (Organic & Earthy Twist)",
+    "mode": "light_preferred",
+    "base": {
+      "light": "#F9F7F2",
+      "dark": "#1A1D1E",
+      "paper": "#FFFFFF",
+      "paper_dark": "#252829"
+    },
+    "primary": {
+      "main": "#E65100",
+      "hover": "#BF360C",
+      "foreground": "#FFFFFF",
+      "description": "International Orange. High energy, focus, action."
+    },
+    "secondary": {
+      "main": "#4A6C6F",
+      "foreground": "#FFFFFF",
+      "description": "Sage Green. Calm, success, growth."
+    },
+    "accent": {
+      "main": "#D9F99D",
+      "foreground": "#1A1D1E",
+      "description": "Highlighter Yellow. AI suggestions, highlights, doodles."
+    },
+    "neutral": {
+      "50": "#F9F7F2",
+      "100": "#F0EFE9",
+      "200": "#E6E4DC",
+      "800": "#2D3133",
+      "900": "#1A1D1E"
+    },
+    "gradients": {
+      "forbidden": "No full-screen gradients.",
+      "allowed": "Subtle noise gradients for card backgrounds only."
+    }
+  },
+  "visual_enhancers": {
+    "textures": {
+      "noise": "Use a subtle SVG noise overlay on the main background to simulate paper grain.",
+      "doodles": "Use abstract geometric shapes as background elements in 'empty' grid spaces."
+    },
+    "borders": {
+      "style": "Solid, 1px or 2px.",
+      "radius": "Mix of Sharp (0px) for containers and Soft (12px) for inner cards.",
+      "color": "border-neutral-200 (Light) / border-neutral-800 (Dark)"
+    },
+    "shadows": {
+      "card": "shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] (Hard shadow for 'Pop' effect)",
+      "hover": "shadow-[6px_6px_0px_0px_rgba(230,81,0,1)] (Orange shadow on hover)"
+    }
+  },
+  "layout": {
+    "grid_system": "Bento Grid (Tetris Mode)",
+    "spacing": {
+      "container_padding": "p-8 md:p-12",
+      "gap": "gap-6 md:gap-8",
+      "internal_card_padding": "p-6"
+    },
+    "rules": [
+      "Never fill 100% of the grid perfectly. Leave 'breathing room'.",
+      "Use col-span-2 for 'Filler' stats to create negative space.",
+      "Mobile-first: Start with grid-cols-1."
+    ]
+  },
+  "components": {
+    "buttons": {
+      "style": "Sharp edges or slight rounded-md. Hard shadow interaction.",
+      "classes": "rounded-md shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] active:translate-y-[2px] active:shadow-none transition-all"
+    },
+    "cards": {
+      "style": "Paper look. White bg, thin border, hard shadow.",
+      "classes": "bg-card border border-border shadow-sm hover:shadow-md transition-shadow duration-300"
+    },
+    "inputs": {
+      "style": "Minimalist. Bottom border only OR solid box with hard shadow.",
+      "classes": "border-2 border-neutral-200 focus:border-primary focus:ring-0"
+    },
+    "flashcards": {
+      "style": "3D Flip Card. Front: Question (Bold). Back: Answer (Regular).",
+      "animation": "preserve-3d perspective-1000"
+    }
+  },
+  "assets": {
+    "images": [
+      {
+        "category": "hero_background",
+        "url": "https://images.unsplash.com/photo-1763811938846-0de457436794?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxzdHVkZW50JTIwc3R1ZHlpbmclMjBtb2Rlcm4lMjBsaWJyYXJ5fGVufDB8fHx8MTc2NTU1MDcwMHww&ixlib=rb-4.1.0&q=85",
+        "description": "Student focused in library - use for Landing Page Hero"
+      },
+      {
+        "category": "doodle_texture",
+        "url": "https://images.unsplash.com/photo-1758045697946-90bb095ab971?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDF8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGdlb21ldHJpYyUyMGRvb2RsZSUyMGFydHxlbnwwfHx8fDE3NjU1NTA3MDF8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Abstract wavy lines - use for section backgrounds or card patterns"
+      },
+      {
+        "category": "study_setup",
+        "url": "https://images.unsplash.com/photo-1745910020846-3d4d0088d24d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwaG9tZSUyMG9mZmljZSUyMGRlc2slMjBzZXR1cHxlbnwwfHx8fDE3NjU1NTA3MDN8MA&ixlib=rb-4.1.0&q=85",
+        "description": "Minimal desk setup - use for 'Study Planner' promo section"
+      }
+    ],
+    "icons": "Use 'lucide-react' (default). For special feature icons, use 'Phosphor Icons' (Duotone) for a softer look."
+  },
+  "motion": {
+    "library": "framer-motion",
+    "preferences": {
+      "reduced_motion": "Respect user settings.",
+      "type": "Spring physics (stiffness: 100, damping: 20) for UI elements.",
+      "page_transition": "Opacity fade + slight y-axis slide."
+    },
+    "specifics": {
+      "flashcard_flip": "RotateY 180deg.",
+      "list_entrance": "StaggerChildren: 0.1s."
+    }
+  },
+  "universal_guidelines": {
+    "anti_patterns": [
+      "No 'Inter' font for headings.",
+      "No generic centered layouts.",
+      "No 'SaaS Blue' primary color.",
+      "No gradients on text unless it's a very specific 'highlight' effect."
+    ],
+    "accessibility": {
+      "contrast": "Ensure 4.5:1 for normal text.",
+      "testing": "All interactive elements must have data-testid attributes."
+    },
+    "code_style": {
+      "components": "Use named exports.",
+      "pages": "Use default exports.",
+      "styling": "Tailwind CSS utility classes first, custom CSS only for complex animations."
+    }
+  },
+  "instructions_to_main_agent": "You are building EduCrate. Follow the 'Electric Clay' theme. Use the provided image URLs for the landing page. Implement the Bento Grid for the dashboard. Ensure the 'Flashcard' component has a smooth 3D flip animation. Use 'Fraunces' font for all major headings to give it a distinct academic personality."
+}
